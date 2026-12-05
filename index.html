@@ -4,39 +4,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Duaa store </title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <!/ل ايقونة السلة والقائمة />
-        <button>cart </button>
-        <button> menu</button>
-        <h1>Duaa</h1>
-        <h1>store</h1>
-        <!/ايقونة البحث />
-<input type="search"> 
-<!/قائمة الجانبية />
-    <nav>
-        <ul>
-            <li>home</li>
-            <li>product</li>
-            <li>contact</li>
-            <li>cart</li>
-            <li>favrits</li>
-            <li>profaile</li>
-        </ul>
+        <!-ل ايقونة السلة والقائمة ->
+<div class="icons-row">
+    <input type="checkbox" id="menu-toggle" class="menu-toggle"/>
+    <label for="menu-toggle" class="menu">☰</label>
+    <nav class="menu-list">
+        <a href="index.html">home</a>
+        <a href="products.html">products</a>
+        <a href="contact.html">contact</a>
+        <a href="cart.html">cart</a>
+        <a href="Favorites.html">Favorites</a>
+        <a href="profile.html">profile</a>
     </nav>
+
+ <h1 class="logo">Duaa <br> <span>store</span></h1>
+   <a href="cart.html" class="cart-icon" aria-label="cart">🛒</a>
+</div>
+
+        <!/ايقونة البحث />
+<div class="search-box"> 
+    <input type="text" class="search-input" placeholder="search">
+    <button type="button" class="search-btn" aria-label="search">🔍</button>
+    <span> </span>
+</div> 
      </header>
     
     <section>
-        <img src="images/cover.jpeg" >
+        <img src="images/cover.jpeg" alt="مجموعة الشتاء">
+        <div class="cover-text">
+            <h4>مجموعة الشتاء</h4>
+            <button  "تسوق الان  "></button> 
+        </div>
     </section>
-    <h2>NEW</h2>
- 
-   
-    <input type="our product">
-    <footer>
 
-    </footer>
-   
+    <h3>NEW</h3>
+
+<div class="our"></div>
+<a href="#">our product→</a>
+</div>
+
+<footer>
+
+<h3>Duaa store</h3>
+<p>انقاقة محتشة بتفاصيل تليق بك</p>
+<span>f</span>
+<span></span>
+<span>📞</span>
+ <hr>
+ <p>2026 Duaa store جميع الحقوق محفوظة</p>
+ </footer>
+
 </body>
 </html>
