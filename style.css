@@ -1,7 +1,7 @@
 body {
     margin: 0;
     padding: 0;
-    background-color: #F5F5DC;
+    background-color: #fdfdf9   ;
     font-family: Arial, Helvetica, sans-serif;
     width: 400px;
     margin-left: auto;
@@ -15,29 +15,21 @@ body {
     padding: 15px 20px;
 }
 /*اسم المتجر وتثبيته بالنص*/
-.logo {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    margin: 0;
-    text-align: center;
-    line-height: 1;
-    font-family:Abril Fatface ;
-}
-.logo-Duaa {
-    display: block;
-    font-size: 36px;
-    line-height: 1;
-    font-weight: bold;
-    color: #2A5C43;
+
+.Duaa {
+   position: static;
+   text-align: center;
+   margin: 0;
+   font-weight: bold;
+    color: #183024;
 
 }
-.logo-store {
-    display: block;
-    font-size: 15px;
-    margin-left: 45px;
-    margin-top: 2px;
-    color: #000;
+.h1-store {
+   position: sticky;
+   left: 20px;
+   margin: 0;
+   font-weight: normal;
+    color: #0b1410;
 
 }
 /* الصف العلوي :القائمة يسار والوغو بالنص والسلة يمين*/
