@@ -1,45 +1,54 @@
 body {
-    margin: 0;
+    margin: 0 auto;
     padding: 0;
     background-color: #fdfdf9   ;
     font-family: Arial, Helvetica, sans-serif;
-    width: 400px;
-    margin-left: auto;
-    margin-right: auto;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
 }
 
+
+/*اسم المتجر وتثبيته بالنص*/
+
+.logo {
+    text-align: center;
+}
+.logo h1  {
+   margin: 0;
+   font-family: Abhaya Libre Medium , sans-serif;
+   font-size: 60px;
+   font-weight: 700px;
+   font-weight: bold;
+   line-height: 1;
+    color: #264d3a;
+}
+
+.logo h2 {
+   margin: 0;
+   font-family:   Abril Fatface , sans-serif;
+   font-size: 10px;
+   font-weight: 400px;
+   text-transform: uppercase;
+    color: #070707;
+}
 .header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 15px 20px;
 }
-/*اسم المتجر وتثبيته بالنص*/
 
-.Duaa {
-   position: static;
-   text-align: center;
-   margin: 0;
-   font-weight: bold;
-    color: #183024;
-
-}
-.h1-store {
-   position: sticky;
-   left: 20px;
-   margin: 0;
-   font-weight: normal;
-    color: #0b1410;
-
-}
 /* الصف العلوي :القائمة يسار والوغو بالنص والسلة يمين*/
 .icons-row {
     position: relative;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 12px 16px;
+    padding: 10px 12px;
 }
+
+
 /*checkboxاخفاء*/
 .menu-toggle {
     position: fixed;
@@ -50,7 +59,7 @@ body {
 .menu {
     display: inline-block;
     font-size: 28px;
-    color: #2A5C43;
+    color: #1e3b2d;
     cursor: pointer;
     position: relative;
     z-index: 20;
@@ -61,10 +70,10 @@ body {
     position: fixed;
     top: 0;
     left: 0;
-    width: 50vw;
-    max-width: 300px;
-    height: 100vh;
-    background-color: white;
+    width: 40vw;
+    max-width: 320px;
+    height: 300vw;
+    background-color: rgb(255,255,255,0.95);
     padding: 90px 24px 22px;
     z-index: 10;
     box-sizing: border-box;
@@ -89,5 +98,89 @@ display: block;
 .cart-icon {
     font-size: 26px;
     text-decoration: none;
-    color:#2A5C43
+    color:#1e3b2d
 }
+
+.hero {
+    position: relative;
+    margin: 0 20px;
+}
+
+.hero img {
+     display: block;
+    width: 100%;
+    height: auto;
+}
+.cover-text {
+position: absolute;
+bottom: 12px;
+right: 15px;
+text-align: center;
+}
+.cover-text h4 {
+    font-family: Inter,sans-serif;
+    font-size: large;
+    color: white;
+    margin: 0 0 8px;
+}
+
+.shop-btn  {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #1e3b2d;
+  color: white;
+  padding: 6px 16px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+/*new*/
+h3 {
+    font-family:Inter ,sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color:#1e3b2d;
+   margin: 20px 20px 10px;
+}
+
+footer {
+background-color: #1e3b2d;
+padding: 6px 0;
+text-align: center;
+width:100%;
+height: auto;
+box-sizing: border-box;
+}
+
+ h4{
+    font-family:Island Moments,serif;
+    font-size: 28px;
+    color: #f0eac5;
+    text-align: center;
+    margin: 0;
+}
+
+ p {
+     font-family: Inter, sans-serif;
+    font-size: 11px;
+    color: #f0eac5;
+    text-align: center;
+    margin: 0;
+}
+
+ .social span {
+    align-items: center;
+    color: white;
+    width: 18px;
+    height: 16px;
+}
+
+
+footer hr {
+    border: none;
+    border-top: 1px solid #f0eac5;
+    margin: 4px  0;
+    width: 100% !important;
+}
+   
