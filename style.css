@@ -10,28 +10,25 @@ body {
 
 
 /*اسم المتجر وتثبيته بالنص*/
-
-.logo {
-    text-align: center;
-}
-.logo h1  {
+ .logo h1 {
    margin: 0;
-   font-family: Abhaya Libre Medium , sans-serif;
-   font-size: 60px;
-   font-weight: 700px;
-   font-weight: bold;
-   line-height: 1;
-    color: #264d3a;
-}
-
+   font-family:Arial, Helvetica, sans-serif;
+   font-size:30px;
+   font-weight: 500px;
+   color: #264738;
+   text-align: center;
+ }
+ 
 .logo h2 {
-   margin: 0;
-   font-family:   Abril Fatface , sans-serif;
-   font-size: 10px;
+    margin: 0;
+   font-family:Abril Fatface , sans-serif;
+   font-size: 20px;
    font-weight: 400px;
-   text-transform: uppercase;
+   text-align: center;
     color: #070707;
 }
+
+  
 .header {
     display: flex;
     justify-content: space-between;
@@ -113,12 +110,12 @@ display: block;
 }
 .cover-text {
 position: absolute;
-bottom: 12px;
+bottom: 16px;
 right: 15px;
 text-align: center;
 }
 .cover-text h4 {
-    font-family: Inter,sans-serif;
+    font-family: Arial,sans-serif;
     font-size: large;
     color: white;
     margin: 0 0 8px;
@@ -129,20 +126,34 @@ text-align: center;
   text-decoration: none;
   background-color: #1e3b2d;
   color: white;
-  padding: 6px 16px;
-  font-size: 12px;
+  padding: 10px 20px;
+  font-size: 15px;
   border-radius: 4px;
 }
 
 /*new*/
 h3 {
     font-family:Inter ,sans-serif;
-    font-size: 20px;
+    font-size: 25px;
     font-weight: 400;
     text-transform: uppercase;
     color:#1e3b2d;
    margin: 20px 20px 10px;
 }
+
+/*تنسيقات لكبسة our products*/
+.btn {
+background-color: rgb(77, 26, 26);
+color: white;
+padding: 6px 8px;
+font-size: medium;
+border-radius: 4px;
+}
+.btn-our {
+    text-align: center;
+    margin: 30px 0; /* عشان نعمل مساحة بين المنتجات وايقونة لour products*/
+}
+
 
 footer {
 background-color: #1e3b2d;
@@ -155,7 +166,7 @@ box-sizing: border-box;
 
  h4{
     font-family:Island Moments,serif;
-    font-size: 28px;
+    font-size: 22px;
     color: #f0eac5;
     text-align: center;
     margin: 0;
@@ -169,7 +180,7 @@ box-sizing: border-box;
     margin: 0;
 }
 
- .social span {
+ .span {
     align-items: center;
     color: white;
     width: 18px;
@@ -184,3 +195,104 @@ footer hr {
     width: 100% !important;
 }
    
+
+/* تنسيقات ل المنتجات النيو  */
+#shop {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.card {
+  background: #fffaf3;
+  border-radius: 14px;
+  padding: 10px  12px;
+  width: 145px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(90, 70, 54, 0.15);
+}
+
+ .card img {
+  width: 140px;
+  height: 210px;                
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.card h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  margin: 12px 0 4px;
+  text-align: center;
+}
+
+ .card p {
+  margin: 0;     
+  font-size: larger;         
+  font-weight: bold;
+  text-align: center;
+  color: black;
+}
+
+
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 0 auto 30px;
+}
+
+.filters button {
+  padding: 4px 10px;
+  border: 2px solid #522d2d;
+  border-radius: 20px;
+  background: transparent;
+  color: #130e0e;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.filters button:hover,
+.filters button.active {
+  background: #522d2d;
+  color: #fcf1e1;
+}
+
+.filters input, #search {
+  padding: 6px 12px;
+  border: 2px solid #c4b6a4;
+  border-radius: 20px;
+  font-size: 1rem;
+  min-width: 200px;
+}
+
+.filters button:focus,
+.filters input:focus, #search:focus {
+  outline: 3px solid #522d2d;
+  outline-offset: 2px;
+}
+
+.empty {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.search-filter-wrap {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 12px;
+margin: 20px auto;
+}
+
+.search-filter-wrap .filters {
+display: none;
+}
+
+.search-filter-wrap:focus-within .filters {
+    display: flex;
+}
+

@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
     <header>
 
         <!-ل ايقونة السلة والقائمة ->
@@ -19,18 +19,29 @@
         <a href="products.html">products</a>
         <a href="contact.html">contact</a>
         <a href="cart.html">cart</a>
-        <a href="Favorites.html">Favorites</a>
-        <a href="profile.html">profile</a>
+       
     </nav>
-<div class="logo"
+
+<div class="logo">
 <h1>Duaa</h1>
 <h2>store</h2>
 </div>
- 
-   <a href="cart.html" class="cart-icon" aria-label="cart">🛒</a>
-</div>
-     </header>
 
+
+   <a href="cart.html" class="cart-icon" aria-label="cart">🛒</a>
+   
+     </header>
+     <div class="search-filter-wrap">
+ <input type="text" id="search" placeholder="Search ...">
+
+     <div class="filters" id="filtersBox">
+    <button id="allBtn">All</button>
+    <button id="twoPieceBtn">عبايات قطعتين</button>
+    <button id="velvetBtn">عبايات مخمل</button>
+    <button id="jalbabBtn">جلابيب</button>
+  </div>
+  </div>
+ 
     <section class="hero">
         <img src="images/cover.jpeg" alt="مجموعة الشتاء">
         <div class="cover-text">
@@ -40,24 +51,24 @@
     </section>
 
     <h3>new</h3>
-    
-    <div class="products" id="products"></div>
 
-<div class="our">
-<a href="products.html">our product→</a>
+<div id="shop"></div>
+
+<div class="btn-our">
+     <a href="products.html" class="btn">our product→</a>
 </div>
+
 
 <footer>
 <h4>Duaa store</h4>
 <p>اناقة محتشمة بتفاصيل تليق بك </p>
 <span>f</span>
-<span></span>
+<span>@</span>
 <span>📞</span>
-</div>
  <hr>
  <p> Duaa store جميع الحقوق محفوظة</p>
  </footer>
-
- <script src="script.js" defer></script>
+<script src="script.js"></script>
+ 
 </body>
 </html>
